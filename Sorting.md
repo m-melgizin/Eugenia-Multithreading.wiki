@@ -12,7 +12,7 @@ void mergesort(RandomIterator first, RandomIterator last, Compare comp, std::siz
 Sorts the elements in the range [`first`, `last`) in non-descending order. 
   - (1) Elements are sorted with respect to `std::less`.
   - (2) Elements are sorted with respect to `comp`.
-  - (1, 2) The implementation will use the number of threads <= `max_threads`.
+  - (1, 2) The implementation will use the number of threads $\le$ `max_threads`.
 
 **Parameters**
   - `first`, `last` - the range of elements to sort.
